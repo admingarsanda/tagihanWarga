@@ -589,9 +589,9 @@
           { label: 'Pembangunan', value: data.Pembangunan },
           { label: 'Lingkungan', value: data.Lingkungan },
           { label: 'Tali Asih', value: data.Tali_Asih },
-          { label: 'Tunggakan', value: data.Tunggakan },
           { label: 'Koperasi', value: data.Koperasi },
           { label: 'Arisan', value: data.Arisan },
+          { label: 'Tunggakan', value: data.Tunggakan },          
         ];
 
         let tableHtml = '';
@@ -621,7 +621,7 @@
         tableHtml += `
             <tr style="font-weight:bold; background:#f9f9f9;">
                 <td>JUMLAH</td>
-                <td>${formatRupiah(data.Total)}</td>
+                <td style="font-size: 12pt;>${formatRupiah(data.Total)}</td>
                 <td></td>
             </tr>
         `;
@@ -665,10 +665,11 @@
                         ${tableHtml}
                     </tbody>
                 </table>
-
+<!--
                 <div style="margin-top: 24px; padding-top: 12px; border-top: 1px solid #ccc;">
                     <p style="font-weight: bold; font-size: 10pt;">PERHATIAN!! Plastik dan Kartu ini tidak boleh hilang</p>
                 </div>
+-->
             </div>
         `;
       }
