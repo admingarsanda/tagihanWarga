@@ -621,7 +621,7 @@
         tableHtml += `
             <tr style="font-weight:bold; font-size: 12pt; background:#f9f9f9;">
                 <td>JUMLAH</td>
-                <td style="font-size: 12pt;>${formatRupiah(data.Total)}</td>
+                <td>${formatRupiah(data.Total)}</td>
                 <td></td>
             </tr>
         `;
@@ -665,11 +665,9 @@
                         ${tableHtml}
                     </tbody>
                 </table>
-
                 <div style="margin-top: 24px; padding-top: 12px; border-top: 1px solid #ccc;">
-                    <p style="font-weight: bold; font-size: 10pt;">PERHATIAN!! Plastik dan Kartu ini tidak boleh hilang</p>
+                    <!--p style="font-weight: bold; font-size: 10pt;">PERHATIAN!! Plastik dan Kartu ini tidak boleh hilang</p-->
                 </div>
-
             </div>
         `;
       }
@@ -689,10 +687,10 @@
           { label: 'Kas RT.03', value: data.Kas_RT },
           { label: 'Pembangunan', value: data.Pembangunan },
           { label: 'Lingkungan', value: data.Lingkungan },
-          { label: 'Tali Asih', value: data.Tali_Asih },
-          { label: 'Tunggakan', value: data.Tunggakan },
+          { label: 'Tali Asih', value: data.Tali_Asih },          
           { label: 'Koperasi', value: data.Koperasi },
           { label: 'Arisan', value: data.Arisan },
+          { label: 'Tunggakan', value: data.Tunggakan },
         ];
 
         // --- UPDATE TAMPILAN WEB (SCREEN) ---
